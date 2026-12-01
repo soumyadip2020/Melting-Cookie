@@ -1,0 +1,6 @@
+{
+  "name": "MELT CLUB",
+  "description": "Artisanal s'mores cookie editorial experience with continuous scroll-driven 3D assembly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
