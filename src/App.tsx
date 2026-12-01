@@ -15,6 +15,7 @@ import { FinalAssemblySection } from './components/FinalAssemblySection';
 import { ProductRevealSection } from './components/ProductRevealSection';
 import { SectionNavigation } from './components/SectionNavigation';
 import { TastingDrawer, type DrawerMode } from './components/TastingDrawer';
+import { ChocolateCursor } from './components/ChocolateCursor';
 
 export default function App() {
   const [drawerOpen, setDrawerOpen] = useState(false);
@@ -61,6 +62,9 @@ export default function App() {
           onMemberSignIn={(email) => setMemberEmail(email)}
           onMemberSignOut={() => setMemberEmail(null)}
         />
+
+        {/* Interactive chocolate-chip cursor & melted chocolate fluid trail */}
+        <ChocolateCursor />
       </div>
     </SmoothScrollProvider>
   );

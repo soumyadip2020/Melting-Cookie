@@ -62,6 +62,12 @@ html.lenis body {
   overflow: hidden;
 }
 
+/* Scoped native cursor suppression — enabled only once custom chocolate cursor mounts cleanly */
+html.melt-custom-cursor,
+html.melt-custom-cursor * {
+  cursor: none !important;
+}
+
 /* Reduced motion accessibility */
 @media (prefers-reduced-motion: reduce) {
   *,
